@@ -1,8 +1,5 @@
-# Analisis Prediksi Penyakit Jantung (Heart Disease Prediction)
-
-> **Ujian Akhir Semester (UAS) - Kecerdasan Buatan**
->
-> Project ini bertujuan untuk memprediksi risiko penyakit jantung menggunakan algoritma Machine Learning: **Decision Tree**.
+# Ujian Akhir Semester (UAS) - Kecerdasan Buatan
+## Project ini bertujuan untuk memenuhi tugas UAS mata kuliah Kecerdasan Buatan dengan memprediksi risiko penyakit jantung menggunakan algoritma Machine Learning: **Decision Tree**.
 
 ---
 
